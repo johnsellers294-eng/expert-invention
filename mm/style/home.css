@@ -1,0 +1,229 @@
+#home.content.active{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2.5rem;
+    width: 90%;
+    max-width: 700px;
+    margin: 2rem auto;
+}
+
+.img-container{
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.img-container::before , .img-container::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: conic-gradient(
+        transparent ,
+        transparent ,
+        transparent ,
+        var(--green)
+    );
+    animation: revolvo 4s linear infinite;
+}
+
+.img-container::after{
+    animation-delay: 2s;
+}
+
+@keyframes revolvo{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.img-container img{
+    width: calc(100% - 15px);
+    height: calc(100% - 15px);
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+}
+
+.details h2{
+    font-size: 2rem;
+}
+
+.details h2 span{
+    background: linear-gradient(to right , var(--green) , var(--white));
+    padding-bottom: 2px;
+    border-bottom: 5px solid var(--green);
+    color: transparent;
+    -webkit-background-clip: text;
+}
+.details h3{
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.details h3 span{
+    color: var(--green);
+    display: inline-block;
+    min-width: 130px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.details h3 span::after{
+    content: "|";
+    margin-left: 5px;
+    animation:  blink 0.7s steps(1) infinite;
+}
+
+@keyframes blink{
+    0% , 100%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 0;
+    }
+}
+
+.details p{
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.bottom{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bottom button,
+.bottom .whatsapp-btn {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    cursor: pointer;
+    background: var(--green);
+    border: none;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.bottom button:hover,
+.bottom .whatsapp-btn:hover {
+    transform: scale(1.1);
+}
+
+.bottom button a i,
+.bottom .whatsapp-btn i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.social-icons{
+    display: flex;
+    font-size: 1.5rem;
+    gap: 10px;
+}
+
+.social-icons a{
+    color: var(--white);
+    transition: all 0.3s ease;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.social-icons a i {
+    font-size: 2rem;
+}
+
+.social-icons a:hover{
+    color: var(--green);
+    scale: 105%;
+}
+
+@media screen and (width >= 768px){
+    #home.content.active{
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+        gap: 3.5rem;
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .social-icons{
+        font-size: 2rem;
+    }
+}
+
+@media screen and (width >= 1024px) {
+    #home.content.active{
+        margin: 2rem auto;
+    }
+
+    .img-container {
+        width: 350px;
+        height: 350px;
+    }
+
+    .details {
+        gap: 30px;
+    }
+
+    .details h2{
+        font-size: 3rem;
+    }
+
+    .details p{
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (width >= 1324px){
+    .details{
+        gap: 30px;
+    }
+
+    .img-container{
+        width: 450px;
+        height: 450px;
+    }
+
+    .details h2{
+        font-size: 3rem;
+    }
+
+    .details h3{
+        font-size: 2.3rem;
+    }
+
+    .details p{
+        font-size: 2rem;
+    }
+}

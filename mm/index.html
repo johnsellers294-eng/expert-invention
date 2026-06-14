@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <title>Apex Trust Marketing</title>
+    <link rel="icon" type="image.jpeg" href="assets/header2.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Professional portfolio of a Senior Web Developer specializing in high-performance, accessible, and SEO-optimized web applications.">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/home.css">
+    <link rel="stylesheet" href="style/review.css">
+    <link rel="stylesheet" href="style/about.css">
+    <link rel="stylesheet" href="style/agency.css">
+    <link rel="stylesheet" href="style/service.css">
+    <link rel="stylesheet" href="style/contact.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+</head>
+<body>
+<div class="main-container">
+    <header>
+        <div class="brand-info">
+            <img src="assets/header2.jpeg" alt="header" title="header">
+            <h2>A T M</h2>
+        </div>
+
+        <div class="menu-area">
+            <input type="checkbox" id="menu-toggle" hidden>
+
+            <label class="menu-icon" for="menu-toggle">
+                <i class="bx bx-menu "></i>
+            </label>
+           
+            <label id="overlay" for="menu-toggle"></label>
+
+            <nav>
+                <a href="#" style="--i:1" data-tab="home" class="navlink active">Home</a>
+                <a href="#" style="--i:2" data-tab="about" class="navlink">About</a>
+                <a href="#" style="--i:3" data-tab="service" class="navlink">Service</a>
+                <a href="#" style="--i:4" data-tab="review" class="navlink">Reviews</a>
+                <a href="#" style="--i:5" data-tab="agency" class="navlink">The Agency</a>
+                <a href="#" style="--i:6" data-tab="contact" class="navlink">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+    
+
+    <section id="home" class="content active">
+        <div class="details">
+            <h2>
+                <span>Boost Credibility</span>
+                Fast
+            </h2>
+            <h3>
+                i`am
+                <span id="typing-span"></span>
+            </h3>
+            <p>Trusted by businesses for 5+ years, we deliver expert SEO, Google Ads, and Reputation Management solutions. Our team helps brands grow online, improve visibility, and maintain a strong, credible reputation.</p>
+
+            <div class="bottom">
+                <a href="https://wa.me/8801730460843" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=61585572163586"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/apex_trust_marketing?igsh=MXUxazA0bzhkdDJ5Yw=="><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/md-rokonuzzaman-rokon-5b933932b?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="img-container">
+            <img src="assets/header.jpeg" alt="?">
+        </div>
+    </section>
+
+    <section id="about" class="content">
+        <div class="sidebar">
+            <h3>Why Hire Me ?</h3>
+            <p>I am passionate about creating beautiful and effective digital experiences by combining creativity with technical expertise. I am highly committed to meeting deadlines and ensuring the highest quality of work. Client satisfaction is my primary motivation. Let’s work together to take your business to the next level</p>
+            <div class="tabs">
+                <span data-section="experience" class="tab active">Experience</span>
+                <span data-section="education" class="tab">Education</span>
+                <span data-section="skills" class="tab">Skills</span>
+                <span data-section="faq" class="tab">FAQ</span>
+                <span data-section="about-me" class="tab">About Me</span>
+            </div>
+        </div>
+
+        <aside id="experience" class="tab-content active">
+            <h3>My <span>Experience</span></h3>
+            <p>With 5+ years of professional experience, I deliver high-quality digital solutions following modern standards. I focus on providing results that ensure your business grows and succeeds in the long run</p>
+            <div class="experience-list"></div>
+        </aside>
+
+
+        
+        <aside id="education" class="tab-content">
+            <h3>My <span>Education</span></h3>
+
+            <p>My education combines a Master’s degree from Dhaka University College with professional training from Digi Learner. This foundation enables me to apply analytical thinking and expert strategies to every project</p>
+
+            <div class="education-list"></div>
+        </aside>
+
+        <aside id="skills" class="tab-content">
+            <h3>My <span>Skills</span></h3>
+            <p>I offer expert digital skills tailored to boost your brand’s credibility. From reputation management to social media growth, I ensure your business stands out and thrives</p>
+            <div class="skills-list"></div>
+        </aside>
+
+        <aside id="about-me" class="tab-content">
+            <h3>About <span>Me</span></h3>
+            <p>I am a dedicated professional focused on delivering measurable results. My approach combines technical precision with strategic marketing to help brands excel in the digital landscape.</p>
+            <div class="my-info"></div>
+        </aside>
+
+        <aside id="faq" class="tab-content">
+            <h3>My<span> FAQ</span></h3>
+            <p>Find answers to the most frequently asked questions below to help you understand everything quickly</p>
+            <div class="faq-list backet-scrollbar">
+                <!-- Accordion items will be rendered by JavaScript -->
+            </div>
+        </aside>
+    </section>
+
+    <section id="service" class="content">
+        <h2>My
+             <span>Services</span>
+        </h2>
+
+        <div id="service-grid">
+        </div>
+    </section>
+
+
+    <section id="review" class="content">
+        <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Write a Review Modal -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle">Write a Review</h2>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <label class="modal-label">Your Rating</label>
+        <div class="modal-stars" id="modalStars" role="group" aria-label="Select rating">
+          <span class="modal-star" data-value="1" role="button" aria-label="1 star" tabindex="0">★</span>
+          <span class="modal-star" data-value="2" role="button" aria-label="2 stars" tabindex="0">★</span>
+          <span class="modal-star" data-value="3" role="button" aria-label="3 stars" tabindex="0">★</span>
+          <span class="modal-star" data-value="4" role="button" aria-label="4 stars" tabindex="0">★</span>
+          <span class="modal-star" data-value="5" role="button" aria-label="5 stars" tabindex="0">★</span>
+        </div>
+        <label class="modal-label" for="reviewName">Your Name</label>
+        <input class="modal-input" type="text" id="reviewName" placeholder="e.g. Jamie Anderson" maxlength="50" />
+        <label class="modal-label" for="reviewText">Your Review</label>
+        <textarea class="modal-textarea" id="reviewText" placeholder="Share your experience..." rows="5" maxlength="600"></textarea>
+        <p class="modal-char-count" id="charCount">0 / 600</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-cancel" id="modalCancel">Cancel</button>
+        <button class="btn-submit" id="modalSubmit">Submit Review</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="page-wrapper">
+    
+    <div class="review-header">
+      <h2>My
+        <span>Reviews</span>
+      </h2>
+
+      <p>Real feedback from clients who trusted my work</p>
+    </div>
+
+
+    <!-- Rating Dashboard -->
+    <section class="dashboard" aria-label="Rating Summary">
+      <div class="dashboard-score">
+        <div class="score-number" id="avgScore">4.7</div>
+        <div class="score-stars" id="avgStars" aria-label="Average rating: 4.7 out of 5"></div>
+        <div class="score-meta" id="totalReviews">Based on 0 reviews</div>
+      </div>
+      <div class="dashboard-divider"></div>
+      <div class="dashboard-breakdown" id="ratingBreakdown" aria-label="Rating breakdown">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="dashboard-cta">
+        <button class="btn-write-review" id="openModal" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+          Write a Review
+        </button>
+      </div>
+    </section>
+
+    <!-- Reviews Grid -->
+    <section class="reviews-section" aria-label="Customer Reviews">
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+    </section>
+
+    <section id="agency" class="content">
+
+  <div class="crw-intro">
+    <h2 class="crw-intro__headline" id="crw-headline">
+      Meet the <em class="crw-intro__accent">Crew</em>
+    </h2>
+    <p class="crw-intro__sub">
+      A collective of engineers, designers, and strategists obsessed with shipping extraordinary work.
+    </p>
+  </div>
+
+  <!-- Grid — populated by JS -->
+  <div class="crw-grid" id="crwGrid" role="list" aria-label="Team members"></div>
+
+  <!-- Decorative corner marks -->
+  <span class="crw-deco crw-deco--tl" aria-hidden="true"></span>
+  <span class="crw-deco crw-deco--br" aria-hidden="true"></span>
+
+    </section>
+
+<section id="contact" class="content" aria-labelledby="contact-heading">
+
+  <!-- ── Inner wrapper ── -->
+  <div class="contact-inner">
+
+    <!-- ── Section Header ── -->
+    <header class="contact-header">
+      <h2 id="contact-heading" class="contact-title">Contact <span>Me</span></h2>
+      <p class="contact-subtitle">
+        Reach out anytime — whether you have a project in mind, a question, or
+        need support. I typically respond within 24 hours.
+      </p>
+    </header>
+
+    <!-- ── Main Grid: Info + Form ── -->
+    <div class="contact-grid">
+
+      <!-- ════════════════════════════════
+           LEFT COLUMN — Info Cards
+           ═══════════════════════════════ -->
+      <aside class="contact-info" aria-label="Contact information">
+
+        <!-- Box 1: Email (fully clickable mailto) -->
+        <a
+          href="mailto:johnsellers294@gmail.com"
+          class="info-card"
+          aria-label="Send email to johnsellers294@gmail.com"
+        >
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="4" width="20" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div class="info-card__body">
+            <span class="info-card__label">Email</span>
+            <span class="info-card__value">johnsellers294@gmail.com</span>
+          </div>
+          <span class="info-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+        <!-- Box 2: Phone (fully clickable tel) -->
+        <a
+          href="tel:+88 01730460843"
+          class="info-card"
+          aria-label="Call +88 01730460843"
+        >
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="info-card__body">
+            <span class="info-card__label">Phone</span>
+            <span class="info-card__value">+88 01730460843</span>
+          </div> <span class="info-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+        <!--
+          ═══════════════════════════════════════════════════════════════
+          GOOGLE BUSINESS / GOOGLE MAPS URL — EDIT HERE
+          ═══════════════════════════════════════════════════════════════
+          PASTE YOUR GOOGLE BUSINESS OR GOOGLE MAPS URL in the href on the
+          <a> tag below (search for: YOUR_GOOGLE_MAPS_LINK_HERE).
+
+          Expected URL types:
+            • Google Maps place link:
+              https://www.google.com/maps/place/...
+            • Google Maps share link:
+              https://maps.google.com/...
+            • Google Business profile link from Google Maps (Share)
+
+          The link opens in a new tab when visitors click the card.
+          ═══════════════════════════════════════════════════════════════
+        -->
+        <!-- Box 3: Google Business / Google Maps (fully clickable) -->
+        <!-- REPLACE THIS URL WITH YOUR GOOGLE BUSINESS / GOOGLE MAPS LINK -->
+        <a
+          href="https://maps.app.goo.gl/EXp72p6yV3TqQLy1A"
+          class="info-card info-card--maps"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View our business location on Google Maps"
+        >
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21s7-4.35 7-11a7 7 0 1 0-14 0c0 6.65 7 11 7 11z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </span>
+          <div class="info-card__body">
+            <span class="info-card__label">Find Us on Google Maps</span>
+            <span class="info-card__value">View on Google Maps</span>
+          </div>
+          <span class="info-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </aside><!-- /contact-info -->
+
+      <!-- ════════════════════════════════
+           RIGHT COLUMN — Contact Form
+           ════════════════════════════════ -->
+     <div class="contact-form-wrap">
+
+        <!-- Alert Container (Error / Success) -->
+        <div
+          id="contact-alert"
+          class="contact-alert"
+          role="alert"
+          aria-live="polite"
+          aria-atomic="true"
+          hidden
+        >
+          <span class="contact-alert__icon" aria-hidden="true"></span>
+          <span class="contact-alert__msg"></span>
+          <button
+            class="contact-alert__close"
+            type="button" 
+            aria-label="Dismiss notification"
+          >
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <form
+          id="contact-form" 
+          class="contact-form"
+          novalidate
+          aria-label="Contact form"
+        >
+          <!-- Row: First Name + Last Name -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-firstname" class="form-label">
+                First Name <span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="cf-firstname"
+                name="firstname"
+                class="form-control"
+                placeholder="John"
+                autocomplete="given-name"
+                required
+                aria-required="true"
+                aria-describedby="err-firstname"
+              />
+              <span
+                id="err-firstname"
+                class="form-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label for="cf-lastname" class="form-label">
+                Last Name <span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text" 
+                id="cf-lastname" 
+                name="lastname"
+                class="form-control"
+                placeholder="Doe"
+                autocomplete="family-name"
+                required
+                aria-required="true"
+                aria-describedby="err-lastname"
+              />
+              <span
+                id="err-lastname"
+                class="form-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+          </div>
+
+          <!-- Row: Email -->
+          <div class="form-group">
+            <label for="cf-email" class="form-label">
+              Email Address <span class="form-required" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="email"
+              id="cf-email"
+              name="email"
+              class="form-control"
+              placeholder="john@example.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-describedby="err-email"
+            />
+            <span
+              id="err-email"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Row: Phone (Optional) -->
+          <div class="form-group">
+            <label for="cf-phone" class="form-label">
+              Phone Number
+              <span class="form-optional">(Optional)</span>
+            </label>
+            <input
+              type="tel"
+              id="cf-phone" 
+              name="phone"
+              class="form-control"
+              placeholder="+1 (123) 456-7890"
+              autocomplete="tel"
+              aria-describedby="err-phone"
+            />
+            <span
+              id="err-phone"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Row: Message -->
+          <div class="form-group">
+            <label for="cf-message" class="form-label">
+             Message <span class="form-required" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              id="cf-message"
+              name="message"
+              class="form-control form-textarea"
+              placeholder="Tell me about your project, idea, or just say hello…"
+              rows="6"
+              required
+              aria-required="true"
+              aria-describedby="err-message"
+            ></textarea>
+            <span
+              id="err-message"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-submit" id="cf-submit">
+            <span class="btn-submit__text">Send Message</span>
+            <span class="btn-submit__loader" aria-hidden="true"></span>
+            <svg class="btn-submit__icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+             <path d="M3 10h14M13 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+        </form>
+      </div><!-- /contact-form-wrap -->
+
+    </div><!-- /contact-grid -->
+
+    <!-- ════════════════════════════════
+         GOOGLE MAP — Full width on mobile
+         Fixed height on desktop
+         ════════════════════════════════ -->
+    </div><!-- /contact-map -->
+
+  </div><!-- /contact-inner -->
+
+</section><!-- /#contact.content -->
+
+
+    </div>
+
+<script src="js/main.js" type="module"></script>
+<script src="js/styl.js" type="module"></script>
+<script src="js/review.js" type="module"></script>
+<script src="js/agency.js" type="module"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/contact.js" type="module"></script>
+</body>
+</html>
